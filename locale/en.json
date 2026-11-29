@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "VRAM watch",
+    "description": "Diagnostic VRAM sampling: after an out-of-memory it shows who grew, whether VRAM spilled into system RAM, and whether it was released."
+  }
+}

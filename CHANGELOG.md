@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.1 — 2026-12-02
+
+插件列表里显示自己的名字和一句话，而不是回退到包名。
+
+- 新增 `locale/zh.json`、`locale/en.json`（`meta.title` / `meta.description`）；
+  `package.json` 的 `exports` 增 `./locale/*.json`、`files` 增 `locale`，随包发布。
+- 0.1.0 的包体里**没有 `locale/`**（locale 是 2026-11-29 才提交的，0.1.0 是 11-18 打的包），
+  所以这一版是把该能力第一次带到用户手里；功能代码零改动。
+- 测试仍 19/19。
+
 ## 0.1.0 — 2026-11-15
 
 首个版本。定位：**诊断**，不是看板。

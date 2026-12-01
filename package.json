@@ -1,6 +1,6 @@
 {
   "name": "@xinming-chenniang/dsh-vram-watch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "诊断式显存监控：常驻轻采样，OOM 之后告诉你是谁吃掉了显存、是否溢出到系统内存、结束后有没有释放。不是又一个显存仪表盘。 | Diagnostic VRAM watch for DSH: samples GPU memory, gives a four-part verdict after an OOM instead of another gauge.",
   "license": "MIT",
   "type": "module",

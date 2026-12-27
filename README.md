@@ -112,7 +112,7 @@ GPU   : 峰值 100% · 均值 29%
 
 | 项 | 实测 |
 | --- | --- |
-| DSH | 0.2.2-rc.3（`engines.dsh >= 0.2.2-rc.3`） |
+| DSH | 0.4.0-rc.1（`engines.dsh >= 0.2.0-rc.2 <0.5.0-0`）；更早实测 0.2.2-rc.3 |
 | 系统 | Windows 11 26220（WDDM 计数器需要 Win10 1809+） |
 | PowerShell | Windows PowerShell 5.1 与 pwsh 7 均实测可用 |
 | Node | >= 20 |
